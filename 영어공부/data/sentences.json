@@ -9244,6 +9244,286 @@
         ],
         "tip": "미팅에서 숫자를 즉답해야 할 때 책임 부담을 낮춰 주는 안전장치이므로, 뒤에 'let me double-check / I'll confirm by email'을 붙여 후속 확인을 약속하는 것이 좋습니다."
       }
+    },
+    {
+      "id": "s147",
+      "en": "Sorry, can I just check what you meant by 'scale-up' there?",
+      "ko": "죄송한데, 방금 말씀하신 '스케일업'이 무슨 뜻인지 확인해도 될까요?",
+      "pattern": "Sorry, can I just check what you meant by ~?",
+      "notes": "<b>캔아이</b>가 이어져서 <b>케나이</b>처럼 들리고, just check는 t가 빠져 <b>저스첵</b>으로 뭉개집니다. what you는 <b>와츄</b>, meant by는 t가 거의 안 들려 <b>멘바이</b>처럼 이어집니다.",
+      "scenario": "survival",
+      "tags": [
+        "clarification",
+        "survival"
+      ],
+      "added": "2026-11-23",
+      "srs": {
+        "box": 1,
+        "next_review": "2026-11-23",
+        "last_result": null
+      },
+      "listening": {
+        "attempts": 0,
+        "correct": 0,
+        "missed_words": [],
+        "weak_accents": []
+      },
+      "study": {
+        "sound": "앞부분 <b>Sorry, can I just check</b>는 빠르게 한 덩어리로 흘러가서 <b>쏘리, 캐나이 줘스첵</b>처럼 들립니다. <b>can I</b>는 n이 다음 모음에 붙어 <b>캐나이</b>가 되고, <b>just check</b>는 just의 t가 탈락해서 <b>져스-첵</b>으로 이어집니다. 이어지는 <b>what you meant by</b>가 가장 뭉개지는 구간인데, what의 t와 you가 만나 <b>와츄</b>가 되고 meant의 t도 거의 사라져 <b>와츄 멘바이</b>처럼 들립니다. 강세는 <b>check</b>와 마지막 핵심어 <b>'scale-UP'</b>에 떨어지고, scale-up은 l 뒤에 모음이 바로 붙어 <b>스케이럽</b>처럼 연결됩니다. 끝의 <b>there</b>는 약하게 <b>데어</b>로 흘려 말하니 문장이 거기서 끝났다는 신호 정도로만 들으면 됩니다.",
+        "examples": [
+          {
+            "en": "Sorry, can I just check what you meant by 'tech transfer' in this context?",
+            "ko": "죄송한데, 이 맥락에서 '기술이전'이 무슨 뜻으로 말씀하신 건지 확인해도 될까요?"
+          },
+          {
+            "en": "Sorry, can I just check what you meant by 'a slight delay' on the CRO side?",
+            "ko": "죄송한데, CRO 쪽에서 '약간의 지연'이라고 하신 게 정확히 어느 정도인지 확인해도 될까요?"
+          },
+          {
+            "en": "Sorry, can I just check what you meant by 'non-core asset' there?",
+            "ko": "죄송한데, 방금 '비핵심 에셋'이라고 하신 게 어떤 의미였는지 확인해도 될까요?"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "can I just check ~",
+            "ko": "'잠깐 확인 좀 할게요'라는 부드러운 끼어들기 표현. just가 요청의 부담을 줄여 줘서 상대 말을 끊을 때도 무례하게 들리지 않습니다."
+          },
+          {
+            "term": "what you meant by ~",
+            "ko": "'~라고 하신 게 무슨 뜻인지'. 단어 자체를 몰라서라기보다 상대가 그 단어를 어떤 의미로 썼는지 확인할 때 씁니다."
+          },
+          {
+            "term": "scale-up",
+            "ko": "바이오 공정에서 실험실 규모에서 파일럿·상업 규모로 생산을 키우는 것. 사업 맥락에서는 '사업 확장'을 뜻하기도 해서 확인이 필요한 대표 단어입니다."
+          }
+        ],
+        "tip": "미팅 중 상대가 쓴 용어가 애매할 때 정중하게 끼어드는 표현으로, 격식 있는 자리에서도 무난하고 'there'를 붙이면 '방금 그 부분'을 가리킵니다."
+      }
+    },
+    {
+      "id": "s148",
+      "en": "Could you run that by me one more time? I missed the numbers.",
+      "ko": "한 번만 더 말씀해 주시겠어요? 숫자를 놓쳤어요.",
+      "pattern": "Could you run ~ by me one more time?",
+      "notes": "Could you는 <b>쿠쥬</b>, run that by me는 <b>러댓바이미</b>로 한 덩어리가 됩니다. one more time은 <b>원모어타임</b>이 빠르게 붙고, missed the는 <b>미스더</b>처럼 d가 묻혀 들립니다.",
+      "scenario": "survival",
+      "tags": [
+        "repetition",
+        "survival"
+      ],
+      "added": "2026-11-23",
+      "srs": {
+        "box": 1,
+        "next_review": "2026-11-23",
+        "last_result": null
+      },
+      "listening": {
+        "attempts": 0,
+        "correct": 0,
+        "missed_words": [],
+        "weak_accents": []
+      },
+      "study": {
+        "sound": "<b>Could you run that</b>는 could의 d와 you가 합쳐져 <b>쿠쥬</b>가 되고, run that은 n 뒤에 th가 약해져 <b>쿠쥬 런냇</b>처럼 한 덩어리로 들립니다. 이어지는 <b>by me</b>는 <b>바이미</b>로 가볍게 붙고, <b>one more time</b>은 <b>원모어타임</b>으로 리듬 있게 흘러가며 강세는 <b>MORE</b>와 <b>TIME</b>에 있습니다. 두 번째 문장 <b>I missed the numbers</b>에서는 missed의 -ed가 [t]로 나면서 바로 the와 붙어 <b>아이 미스트더</b>, 거의 <b>미스떠</b>처럼 들립니다. 핵심 정보는 마지막 <b>NUMbers</b>에 강세가 오니, 앞부분이 뭉개져도 numbers만 잡으면 '숫자를 놓쳤다'는 뜻을 알 수 있습니다. 전체적으로 run–that–by가 빠르게 지나가니 <b>런냇바이</b>를 한 단어처럼 귀에 익혀 두세요.",
+        "examples": [
+          {
+            "en": "Could you run the revised timeline by me one more time? I missed the milestone dates.",
+            "ko": "수정된 일정을 한 번만 더 설명해 주시겠어요? 마일스톤 날짜를 놓쳤어요."
+          },
+          {
+            "en": "Could you run the budget breakdown by me one more time? I missed the CRO costs.",
+            "ko": "예산 내역을 한 번만 더 짚어 주시겠어요? CRO 비용 부분을 놓쳤어요."
+          },
+          {
+            "en": "Could you run that by me one more time? I missed the part about the dosing schedule.",
+            "ko": "그거 한 번만 더 말씀해 주시겠어요? 투여 일정 부분을 놓쳤어요."
+          }
+        ],
+        "vocab": [
+          {
+            "term": "run A by B",
+            "ko": "A를 B에게 설명하거나 의견을 묻다. 'run that by me again'은 '다시 한 번 설명해 달라', 'run it by my team'은 '팀에 먼저 확인해 보겠다'는 뜻으로 실무에서 매우 자주 씁니다."
+          },
+          {
+            "term": "one more time",
+            "ko": "'한 번 더'. again보다 요청이 구체적이고 부드럽게 들립니다."
+          },
+          {
+            "term": "I missed ~",
+            "ko": "'~를 놓쳤어요'. 못 알아들었다는 걸 내 탓으로 돌려 상대에게 부담 없이 반복을 요청할 때 좋습니다."
+          }
+        ],
+        "tip": "숫자·날짜처럼 정확해야 하는 정보를 놓쳤을 때 쓰는 표현으로, 무엇을 놓쳤는지 함께 말하면 상대가 그 부분만 다시 말해 줘서 효율적입니다."
+      }
+    },
+    {
+      "id": "s149",
+      "en": "What's the critical path here, and where do we have some slack?",
+      "ko": "여기서 크리티컬 패스는 뭐고, 어디에 여유가 좀 있나요?",
+      "pattern": "What's the ~ here, and where do we have some ~?",
+      "notes": "What's the는 <b>왓츠더</b>가 줄어 <b>와츠더</b>로 들립니다. critical은 플랩 t로 <b>크리리컬</b>, where do we는 <b>웨어루위</b>처럼 d가 약해지고, have some은 <b>해브썸</b>이 <b>햅썸</b>으로 붙습니다.",
+      "scenario": "internal-update",
+      "tags": [
+        "project-management",
+        "scheduling"
+      ],
+      "added": "2026-11-23",
+      "srs": {
+        "box": 1,
+        "next_review": "2026-11-23",
+        "last_result": null
+      },
+      "listening": {
+        "attempts": 0,
+        "correct": 0,
+        "missed_words": [],
+        "weak_accents": []
+      },
+      "study": {
+        "sound": "<b>What's the critical path here</b>는 what's the가 <b>왓츠더</b>, 빠르면 <b>왓써</b>로 줄어들고, critical의 t가 flap되어 <b>크리리컬</b>처럼 부드럽게 들립니다. 강세는 <b>CRItical PATH</b>에 떨어지고 끝의 <b>here</b>는 약하게 붙습니다. 뒷부분 <b>and where do we have</b>는 and가 <b>은</b>으로 줄고 do we가 <b>두위</b>로 붙어 <b>은웨어두위해브</b>처럼 한 번에 흘러갑니다. <b>some slack</b>은 some이 약형 <b>섬</b>으로 줄고 s와 s가 겹쳐 <b>섬슬랙</b>이 되며, 핵심 정보인 <b>SLACK</b>에 강세가 옵니다. 결국 강하게 들리는 건 critical path와 slack 두 군데이니 이 두 단어를 중심으로 듣는 연습을 하세요.",
+        "examples": [
+          {
+            "en": "What's the critical path for the IND filing, and where do we have some buffer?",
+            "ko": "IND 신청까지 크리티컬 패스가 뭐고, 어디에 여유가 좀 있나요?"
+          },
+          {
+            "en": "What's the bottleneck here, and where do we have some flexibility with the CRO?",
+            "ko": "여기서 병목이 뭐고, CRO 쪽에서 어디에 좀 유연성이 있나요?"
+          },
+          {
+            "en": "What's the main risk here, and where do we have some room to negotiate?",
+            "ko": "여기서 주요 리스크가 뭐고, 어디에 협상할 여지가 좀 있나요?"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "critical path",
+            "ko": "프로젝트 관리 용어로, 하나라도 늦어지면 전체 일정이 늦어지는 작업들의 연결. PM이 일정 회의에서 가장 먼저 확인하는 개념입니다."
+          },
+          {
+            "term": "slack",
+            "ko": "일정상의 여유 시간(float). 'There's no slack in the schedule'은 '일정에 여유가 전혀 없다'는 뜻입니다."
+          },
+          {
+            "term": "buffer",
+            "ko": "만일을 대비한 여유분. 'build in a buffer'는 '여유 기간을 넣어 두다'라는 콜로케이션입니다."
+          }
+        ],
+        "tip": "사내 일정 점검 회의에서 PM이 팀원에게 묻는 질문으로 격식이 중립적이며, slack은 일정 맥락에서만 '여유'라는 뜻이라 다른 맥락에서 쓸 때는 주의하세요."
+      }
+    },
+    {
+      "id": "s150",
+      "en": "I'd like to get your thoughts on this before we finalize anything.",
+      "ko": "뭔가 확정하기 전에 이 건에 대해 의견을 듣고 싶어요.",
+      "pattern": "I'd like to get your thoughts on ~ before we ~.",
+      "notes": "I'd like to는 <b>아라잌투</b>처럼 d가 거의 사라지고 to는 <b>터</b>로 약해집니다. get your는 <b>게춰</b>, thoughts on this는 <b>쏫첸디스</b>처럼 이어지고, before we는 <b>비포위</b>가 빠르게 붙습니다.",
+      "scenario": "meeting",
+      "tags": [
+        "opinions",
+        "decision-making"
+      ],
+      "added": "2026-11-23",
+      "srs": {
+        "box": 1,
+        "next_review": "2026-11-23",
+        "last_result": null
+      },
+      "listening": {
+        "attempts": 0,
+        "correct": 0,
+        "missed_words": [],
+        "weak_accents": []
+      },
+      "study": {
+        "sound": "<b>I'd like to</b>는 I'd의 d가 거의 안 들리고 like의 k와 to가 붙어 <b>아잇라익투</b>, 빠르면 <b>알라익트</b>처럼 들립니다. <b>get your thoughts on this</b>는 get의 t와 your가 합쳐져 <b>게쳐</b>가 되고 thoughts on이 이어져 <b>게쳐 쏘츠온디스</b>로 흐릅니다. 강세는 <b>THOUGHTS</b>에 떨어지고 thoughts의 [θ]는 한국어 'ㅆ'에 가깝게 들립니다. 뒷부분 <b>before we finalize anything</b>은 before we가 <b>비포위</b>로 약하게 붙고, <b>FInalize ANything</b>에 강세가 오며 finalize의 z가 anything과 연결되어 <b>파이널라이제니띵</b>처럼 들립니다. 결국 '생각(thoughts)'과 '확정(finalize)' 두 강세어만 잡으면 뜻이 잡힙니다.",
+        "examples": [
+          {
+            "en": "I'd like to get your thoughts on the CRO shortlist before we send out the RFP.",
+            "ko": "RFP를 보내기 전에 CRO 후보 명단에 대한 의견을 듣고 싶습니다."
+          },
+          {
+            "en": "I'd like to get your thoughts on this asset before we take it to the investment committee.",
+            "ko": "투자위원회에 올리기 전에 이 에셋에 대한 의견을 듣고 싶습니다."
+          },
+          {
+            "en": "I'd like to get your thoughts on the new timeline before we commit to the partner.",
+            "ko": "파트너에게 확약하기 전에 새 일정에 대한 의견을 듣고 싶습니다."
+          }
+        ],
+        "vocab": [
+          {
+            "term": "get your thoughts on ~",
+            "ko": "'~에 대한 의견을 듣다'. 'What do you think?'보다 정중하고, 상대를 의사결정에 참여시킨다는 느낌을 줍니다."
+          },
+          {
+            "term": "finalize",
+            "ko": "최종 확정하다. 'finalize the contract/budget/protocol'처럼 계약·예산·문서와 자주 어울립니다."
+          },
+          {
+            "term": "before we ~ anything",
+            "ko": "'뭐든 결정하기 전에'. anything을 붙이면 아직 아무것도 정해지지 않았다는 걸 강조해 상대 의견이 실제로 반영된다는 신호가 됩니다."
+          }
+        ],
+        "tip": "상사·파트너·외부 전문가에게 결정 전 의견을 구할 때 쓰는 정중하고 격식 있는 표현으로, 상대를 존중한다는 인상을 줍니다."
+      }
+    },
+    {
+      "id": "s151",
+      "en": "If it's not too much trouble, could you send that over by Monday?",
+      "ko": "번거롭지 않으시면, 그거 월요일까지 보내주실 수 있을까요?",
+      "pattern": "If it's not too much trouble, could you ~ by ~?",
+      "notes": "If it's는 <b>이프잇츠</b>가 <b>이피츠</b>로, not too는 t가 겹쳐 <b>나투</b>로 줄어듭니다. could you는 <b>쿠쥬</b>, send that over는 <b>쎈댓오버</b>가 <b>쎈대로버</b>처럼 플랩 t로 이어집니다.",
+      "scenario": "general",
+      "tags": [
+        "requests",
+        "email"
+      ],
+      "added": "2026-11-23",
+      "srs": {
+        "box": 1,
+        "next_review": "2026-11-23",
+        "last_result": null
+      },
+      "listening": {
+        "attempts": 0,
+        "correct": 0,
+        "missed_words": [],
+        "weak_accents": []
+      },
+      "study": {
+        "sound": "<b>If it's not too much trouble</b>는 if it's가 붙어 <b>이피츠</b>가 되고, not의 t가 탈락해서 <b>낫투</b>가 <b>나투</b>처럼 이어지며 전체가 <b>이피츠 나투머치 트러블</b>로 흐릅니다. 강세는 <b>MUCH TROUble</b>에 있고, trouble의 tr은 <b>츄</b>에 가까워 <b>츄러블</b>처럼 들립니다. 뒷부분 <b>could you send that over</b>는 could you가 <b>쿠쥬</b>, that over가 t flap으로 <b>대로버</b>가 되어 <b>쿠쥬 센대로버</b>처럼 한 덩어리로 들립니다. send의 d도 that 앞에서 거의 사라집니다. 마지막 <b>by MONday</b>에 핵심 강세가 오니, 앞의 공손한 쿠션 표현은 흘려듣고 '무엇을·언제까지'에 집중하세요.",
+        "examples": [
+          {
+            "en": "If it's not too much trouble, could you share the raw data by Friday?",
+            "ko": "번거롭지 않으시면 금요일까지 원본 데이터를 공유해 주실 수 있을까요?"
+          },
+          {
+            "en": "If it's not too much trouble, could you send the updated quote by end of week?",
+            "ko": "번거롭지 않으시면 이번 주 안으로 수정 견적을 보내 주실 수 있을까요?"
+          },
+          {
+            "en": "If it's not too much trouble, could you loop in your QA team by Wednesday?",
+            "ko": "번거롭지 않으시면 수요일까지 QA 팀도 함께 참여시켜 주실 수 있을까요?"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "If it's not too much trouble",
+            "ko": "'번거롭지 않으시다면'. 요청 앞에 붙이는 공손한 쿠션어로, 외부 파트너나 윗사람에게 부탁할 때 부담을 덜어 줍니다."
+          },
+          {
+            "term": "send ~ over",
+            "ko": "'~를 보내 주다'. over가 붙으면 '이쪽으로 넘겨 달라'는 느낌이 들어 send보다 구어적이고 자연스럽습니다."
+          },
+          {
+            "term": "by + 요일/날짜",
+            "ko": "'~까지'(마감 기한). until은 '그때까지 계속'이라 마감을 말할 때는 반드시 by를 씁니다."
+          }
+        ],
+        "tip": "외부 CRO·파트너에게 마감을 정중하게 요청할 때 좋지만, 너무 자주 쓰면 지나치게 저자세로 들릴 수 있으니 급하지 않은 부탁에 쓰세요."
+      }
     }
   ]
 }

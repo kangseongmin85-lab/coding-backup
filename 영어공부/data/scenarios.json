@@ -957,6 +957,137 @@
         }
       ],
       "auto": true
+    },
+    {
+      "id": "sc10",
+      "title": "CDMO 엔지니어링 배치 지연·스케일업 일정 점검 콜",
+      "scenario": "cro-negotiation",
+      "brief": "임상 시료를 생산하는 CDMO에서 200L 엔지니어링 배치가 바이오리액터 적격성 문제로 멈췄다는 연락이 왔다. 지연 원인과 1,000L 스케일업 일정이 어떻게 바뀌는지 확인하고 일정을 다시 맞춰야 한다.",
+      "goal": "지연 원인과 크리티컬 패스를 확인하고, 수정 일정을 서면으로 받으며, 내부 승인 후 후속 콜을 잡는다.",
+      "partner": {
+        "name": "Claire Bennett",
+        "role": "CDMO 프로젝트 매니저",
+        "voice": "gb-f"
+      },
+      "turns": [
+        {
+          "role": "partner",
+          "en": "Thanks for making time. I'm afraid our second engineering batch is on hold this week.",
+          "ko": "시간 내주셔서 감사합니다. 죄송하지만 이번 주 두 번째 엔지니어링 배치가 보류됐습니다.",
+          "aid": "p01"
+        },
+        {
+          "role": "user",
+          "ref": "s136",
+          "en": "What's driving the delay on your end, if you don't mind me asking?",
+          "ko": "실례가 안 된다면, 그쪽에서 지연되는 원인이 뭔가요?",
+          "hint": "지연 원인을 정중하게 묻기 (if you don't mind me asking = 실례가 안 된다면)"
+        },
+        {
+          "role": "partner",
+          "en": "The new bioreactor failed its qualification check, so that batch can't start until we requalify.",
+          "ko": "새 바이오리액터가 적격성 점검에 통과하지 못해서, 재적격성 평가 전까지는 그 배치를 시작할 수 없습니다.",
+          "aid": "p02"
+        },
+        {
+          "role": "user",
+          "ref": "s143",
+          "en": "Just to check I'm following, which batch are we talking about here?",
+          "ko": "제가 제대로 따라가고 있는지 확인하려고요, 지금 어느 배치 얘기하시는 거죠?",
+          "hint": "어느 배치를 말하는지 확인하기"
+        },
+        {
+          "role": "partner",
+          "en": "Engineering batch two, the 200-liter run. The GMP batch itself isn't affected yet.",
+          "ko": "엔지니어링 배치 2번, 200리터 생산분입니다. GMP 배치는 아직 영향이 없습니다.",
+          "aid": "p03"
+        },
+        {
+          "role": "partner",
+          "en": "Once that's done, we'd move straight into scale-up and shift the GMP run to March.",
+          "ko": "그게 끝나면 바로 스케일업으로 넘어가고, GMP 생산은 3월로 옮기려고 합니다.",
+          "aid": "p04"
+        },
+        {
+          "role": "user",
+          "ref": "s147",
+          "en": "Sorry, can I just check what you meant by 'scale-up' there?",
+          "ko": "죄송한데, 방금 말씀하신 '스케일업'이 무슨 뜻인지 확인해도 될까요?",
+          "hint": "상대가 쓴 용어 'scale-up'의 정확한 의미 확인하기"
+        },
+        {
+          "role": "partner",
+          "en": "Going from 200 to 1,000 liters, which needs a fresh tech-transfer review on our side.",
+          "ko": "200리터에서 1,000리터로 늘리는 건데, 저희 쪽에서 기술이전 검토를 새로 해야 합니다.",
+          "aid": "p05"
+        },
+        {
+          "role": "user",
+          "ref": "s149",
+          "en": "What's the critical path here, and where do we have some slack?",
+          "ko": "여기서 크리티컬 패스는 뭐고, 어디에 여유가 좀 있나요?",
+          "hint": "일정의 핵심 경로와 여유 구간 묻기 (slack = 일정 여유)"
+        },
+        {
+          "role": "partner",
+          "en": "Requalification is the critical path. Release testing has maybe a week of slack.",
+          "ko": "재적격성 평가가 크리티컬 패스입니다. 출하 시험 쪽에는 일주일 정도 여유가 있을 겁니다.",
+          "aid": "p06"
+        },
+        {
+          "role": "user",
+          "ref": "s125",
+          "en": "Realistically, how soon can you turn that around?",
+          "ko": "현실적으로, 그거 얼마나 빨리 처리해 주실 수 있나요?",
+          "hint": "현실적으로 얼마나 빨리 처리할 수 있는지 묻기 (turn around = 처리해서 돌려주다)"
+        },
+        {
+          "role": "partner",
+          "en": "If the parts arrive Monday, about ten days. We could also run testing in parallel.",
+          "ko": "부품이 월요일에 도착하면 열흘 정도요. 시험도 병행해서 진행할 수 있습니다.",
+          "aid": "p07"
+        },
+        {
+          "role": "user",
+          "ref": "s065",
+          "en": "Let's put that in writing to avoid any confusion.",
+          "ko": "혼선 방지를 위해 그건 문서로 남기죠.",
+          "hint": "오해가 없도록 서면으로 받자고 하기"
+        },
+        {
+          "role": "partner",
+          "en": "Of course. I'll send a revised schedule. Could you approve the parallel testing plan today?",
+          "ko": "물론이죠. 수정 일정을 보내드리겠습니다. 병행 시험 계획은 오늘 승인해 주실 수 있을까요?",
+          "aid": "p08"
+        },
+        {
+          "role": "user",
+          "ref": "s144",
+          "en": "I'll need to run this by my manager before I can commit.",
+          "ko": "확정하기 전에 제 매니저에게 먼저 확인받아야 할 것 같습니다.",
+          "hint": "확답 전에 상사 승인이 필요하다고 말하기 (run by = ~에게 확인받다)"
+        },
+        {
+          "role": "partner",
+          "en": "Understood. Shall we reconnect once you've had a chance to discuss it internally?",
+          "ko": "알겠습니다. 내부 논의를 하신 뒤에 다시 이야기 나눌까요?",
+          "aid": "p09"
+        },
+        {
+          "role": "user",
+          "ref": "s067",
+          "en": "Let's pencil in a follow-up for next Tuesday.",
+          "ko": "다음 주 화요일에 후속 미팅을 임시로 잡아두죠.",
+          "hint": "다음 주 화요일로 후속 미팅을 잠정적으로 잡기 (pencil in = 잠정 일정으로 잡다)"
+        },
+        {
+          "role": "partner",
+          "en": "Tuesday works for me. I'll get the revised schedule to you before then.",
+          "ko": "화요일 좋습니다. 그 전에 수정 일정을 보내드리겠습니다.",
+          "aid": "p10"
+        }
+      ],
+      "auto": true
     }
   ]
 }
