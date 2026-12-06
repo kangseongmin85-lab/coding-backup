@@ -1088,6 +1088,131 @@
         }
       ],
       "auto": true
+    },
+    {
+      "id": "sc11",
+      "title": "안정성시험 6개월 시점 데이터 리뷰 콜",
+      "scenario": "cro-results-review",
+      "brief": "CRO가 바이오의약품 안정성시험의 6개월 시점 결과를 공유했다. SEC 분석에서 변동성이 커졌고, CRO는 재시험이 필요하다며 최종 보고서 일정이 밀릴 수 있다고 한다. 당신은 PM으로서 원인과 일정을 확인하고 앞으로의 재현성 관리를 요청해야 한다.",
+      "goal": "결과 변화의 원인과 재시험 일정을 정확히 확인하고, 재현성 관리와 데이터 조기 공유를 합의한다.",
+      "partner": {
+        "name": "Dr. Emily Carter",
+        "role": "CRO 스터디 디렉터 (Study Director)",
+        "voice": "gb-f"
+      },
+      "turns": [
+        {
+          "role": "partner",
+          "en": "Morning! We've finished the six-month timepoint, and the report is in the shared folder.",
+          "ko": "안녕하세요! 6개월 시점 시험을 마쳤고, 보고서는 공유 폴더에 올려두었습니다.",
+          "aid": "p01"
+        },
+        {
+          "role": "user",
+          "ref": "s001",
+          "en": "Could you walk me through the stability data from the last batch?",
+          "ko": "지난 배치의 안정성 데이터를 차근차근 설명해 주시겠어요?",
+          "hint": "마지막 배치 안정성 데이터를 하나씩 설명해 달라고 요청하세요."
+        },
+        {
+          "role": "partner",
+          "en": "Sure. Potency held up well, but we saw higher variability in the SEC assay this round.",
+          "ko": "네. 역가는 잘 유지됐는데, 이번 차수에 SEC 분석의 변동성이 커졌습니다.",
+          "aid": "p02"
+        },
+        {
+          "role": "user",
+          "ref": "s145",
+          "en": "Can you shed some light on why the results changed?",
+          "ko": "결과가 왜 바뀌었는지 좀 설명해 주실 수 있나요?",
+          "hint": "결과가 왜 달라졌는지 설명해 달라고 하세요."
+        },
+        {
+          "role": "partner",
+          "en": "We think it's the new column lot. We're rerunning those samples to confirm.",
+          "ko": "새 컬럼 로트 때문인 것 같습니다. 확인하려고 해당 시료를 재시험하고 있어요.",
+          "aid": "p03"
+        },
+        {
+          "role": "user",
+          "ref": "s154",
+          "en": "Do you have a rough sense of when the results will be ready?",
+          "ko": "결과가 언제쯤 나올지 대략 감이 있으신가요?",
+          "hint": "재시험 결과가 대략 언제 나올지 물어보세요."
+        },
+        {
+          "role": "partner",
+          "en": "Probably soon — we've just got a bit of a backlog on our end right now.",
+          "ko": "아마 곧 나올 거예요. 지금 저희 쪽에 밀린 작업이 좀 있어서요.",
+          "aid": "p04"
+        },
+        {
+          "role": "user",
+          "ref": "s053",
+          "en": "When you say 'soon', what timeframe are we talking about?",
+          "ko": "'곧'이라고 하시면, 어느 정도 기간을 말씀하시는 거죠?",
+          "hint": "'곧'이 구체적으로 언제인지 짚어 물어보세요."
+        },
+        {
+          "role": "partner",
+          "en": "Realistically, about two weeks, so the final report would slip to mid-January.",
+          "ko": "현실적으로 2주 정도라서, 최종 보고서는 1월 중순으로 밀릴 것 같습니다.",
+          "aid": "p05"
+        },
+        {
+          "role": "user",
+          "ref": "s005",
+          "en": "Let me make sure I got that right — you need two more weeks?",
+          "ko": "제가 제대로 이해했는지 확인할게요 — 2주가 더 필요하다는 말씀이죠?",
+          "hint": "2주가 더 필요하다는 게 맞는지 다시 확인하세요."
+        },
+        {
+          "role": "partner",
+          "en": "Yes, two weeks to cover the reruns and the QA review of the report.",
+          "ko": "네, 재시험과 보고서 QA 검토까지 해서 2주입니다.",
+          "aid": "p06"
+        },
+        {
+          "role": "user",
+          "ref": "s004",
+          "en": "From our side, the main concern is the reproducibility of the assay.",
+          "ko": "저희 쪽에서 가장 우려하는 부분은 어세이의 재현성입니다.",
+          "hint": "우리 쪽 핵심 우려는 일정보다 분석의 재현성이라고 분명히 말하세요."
+        },
+        {
+          "role": "partner",
+          "en": "Understood. We could add a system suitability check to every run going forward.",
+          "ko": "알겠습니다. 앞으로 매 런마다 시스템 적합성 확인을 추가할 수 있습니다.",
+          "aid": "p07"
+        },
+        {
+          "role": "user",
+          "ref": "s064",
+          "en": "That works on our end.",
+          "ko": "저희 쪽은 그걸로 괜찮습니다.",
+          "hint": "그 제안이면 우리 쪽은 괜찮다고 수락하세요."
+        },
+        {
+          "role": "partner",
+          "en": "Great. I'll update the study plan and send it over for your sign-off.",
+          "ko": "좋습니다. 시험 계획서를 수정해서 승인받으시도록 보내드릴게요.",
+          "aid": "p08"
+        },
+        {
+          "role": "user",
+          "ref": "s141",
+          "en": "Going forward, it'd be helpful to get the data a bit earlier.",
+          "ko": "앞으로는 데이터를 조금 더 일찍 받으면 도움이 될 것 같아요.",
+          "hint": "앞으로는 데이터를 조금 더 일찍 받으면 좋겠다고 정중히 요청하세요."
+        },
+        {
+          "role": "partner",
+          "en": "Fair enough — we'll share the raw data as soon as each run is complete.",
+          "ko": "맞는 말씀입니다. 앞으로는 런이 끝나는 대로 원데이터를 공유하겠습니다.",
+          "aid": "p09"
+        }
+      ],
+      "auto": true
     }
   ]
 }

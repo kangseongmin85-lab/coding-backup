@@ -9524,6 +9524,286 @@
         ],
         "tip": "외부 CRO·파트너에게 마감을 정중하게 요청할 때 좋지만, 너무 자주 쓰면 지나치게 저자세로 들릴 수 있으니 급하지 않은 부탁에 쓰세요."
       }
+    },
+    {
+      "id": "s152",
+      "en": "Sorry, I think you're on mute — could you try that again?",
+      "ko": "죄송한데, 음소거 상태이신 것 같아요 — 다시 말씀해 주시겠어요?",
+      "pattern": "Sorry, I think you're ~ — could you try that again?",
+      "notes": "<b>아이씽큐어</b>처럼 I think you're가 한 덩어리로 붙고, you're는 약하게 <b>여</b> 정도로만 들려요. on mute는 <b>온뮤ㅌ</b>로 이어지고 끝 t는 거의 안 들립니다. could you는 <b>쿠쥬</b>, try that again은 <b>트라이댓어겐</b>처럼 that의 t가 다음 모음과 붙어 <b>대러겐</b>에 가깝게 들리기도 해요.",
+      "scenario": "survival",
+      "tags": [
+        "online-meeting",
+        "clarification"
+      ],
+      "added": "2026-11-30",
+      "srs": {
+        "box": 1,
+        "next_review": "2026-11-30",
+        "last_result": null
+      },
+      "listening": {
+        "attempts": 0,
+        "correct": 0,
+        "missed_words": [],
+        "weak_accents": []
+      },
+      "study": {
+        "sound": "이 문장은 <b>Sorry, | I think you're on mute | — could you | try that again?</b> 네 덩어리로 끊어 들으면 됩니다. 앞의 <b>I think</b>는 <b>아이띵</b>처럼 빠르게 흘러가고, <b>you're</b>는 '유어'가 아니라 약형 <b>여</b>로 줄어 <b>아이띵켜론뮤트</b>처럼 한 덩어리로 들립니다. <b>on mute</b>는 n과 m이 붙어 <b>온뮤-ㅌ</b>가 되고, 끝 t는 거의 터뜨리지 않아 '뮤'에서 끊긴 듯 들립니다. 강세는 <b>MUTE</b>에 가장 세게 떨어지므로 이 단어만 잡아도 뜻이 통합니다. 뒷부분 <b>could you</b>는 d+y가 합쳐져 <b>쿠쥬</b>, <b>try that again</b>은 tr이 '츄'처럼 소리 나고 that의 t가 다음 모음과 이어져 <b>츄라이대러겐</b>처럼 들립니다. 끝의 <b>aGAIN</b>은 둘째 음절에 강세가 있어 앞의 a가 거의 '어'로 묻힙니다.",
+        "examples": [
+          {
+            "en": "Sorry, I think you're breaking up a bit — could you try that again?",
+            "ko": "죄송해요, 소리가 좀 끊기는 것 같아요 — 다시 한번 말씀해 주시겠어요?"
+          },
+          {
+            "en": "Sorry, I think your screen is frozen — could you try sharing it again?",
+            "ko": "죄송한데 화면이 멈춘 것 같아요 — 다시 공유해 주시겠어요?"
+          },
+          {
+            "en": "Sorry, I think we lost you for a second — could you repeat the last part on the assay timeline?",
+            "ko": "죄송해요, 잠깐 연결이 끊겼던 것 같아요 — 어세이 일정 마지막 부분을 다시 말씀해 주시겠어요?"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "be on mute",
+            "ko": "마이크가 음소거 상태다. 화상회의 필수 표현으로 'You're on mute'는 상대에게 알려줄 때 가장 흔히 씀."
+          },
+          {
+            "term": "try that again",
+            "ko": "'다시 해 보다' → 회의에서는 '다시 말씀해 주세요'의 부드러운 표현. Repeat that보다 상대 탓을 덜 하는 느낌."
+          },
+          {
+            "term": "break up",
+            "ko": "(통화·화상에서) 소리가 끊기다. 'You're breaking up'으로 연결 상태가 나쁠 때 씀."
+          }
+        ],
+        "tip": "화상회의에서 누구에게나 쓸 수 있는 정중한 표현 — 'Sorry'와 'I think'로 상대를 탓하지 않게 완충하는 게 핵심이며, 임원 앞에서도 무난함."
+      }
+    },
+    {
+      "id": "s153",
+      "en": "Sorry, go ahead — I think we were talking over each other.",
+      "ko": "죄송해요, 먼저 말씀하세요 — 저희가 동시에 말한 것 같네요.",
+      "pattern": "Sorry, go ahead — I think we were ~",
+      "notes": "go ahead는 <b>고우어헤드</b>가 한 번에 이어져 <b>고어헤ㄷ</b>처럼 빠르게 지나가요. we were는 둘 다 약하게 <b>위워</b>로 뭉개지고, talking over each other는 <b>토킹오버이치아더</b>가 끊김 없이 이어져 over each가 <b>오버리치</b>처럼 붙어 들립니다.",
+      "scenario": "survival",
+      "tags": [
+        "online-meeting",
+        "turn-taking"
+      ],
+      "added": "2026-11-30",
+      "srs": {
+        "box": 1,
+        "next_review": "2026-11-30",
+        "last_result": null
+      },
+      "listening": {
+        "attempts": 0,
+        "correct": 0,
+        "missed_words": [],
+        "weak_accents": []
+      },
+      "study": {
+        "sound": "<b>Sorry, go ahead | — I think | we were talking | over each other.</b>로 끊어 들으세요. <b>go ahead</b>는 go의 끝 w음이 ahead와 이어져 <b>고워헤드</b>, 끝 d는 거의 안 들려 <b>고어헤</b>처럼 짧게 끝납니다. <b>I think we were</b>는 기능어가 몰려 있어 <b>아이띵위워</b>로 납작하게 뭉개지고, <b>were</b>는 '워ㄹ'로 약하게 스쳐 지나갑니다. <b>talking</b>은 l이 묵음이라 <b>토킨</b>, 끝 -ing의 g도 탈락합니다. 마지막 <b>over each other</b>가 핵심인데 r과 모음이 이어지면서 <b>오버리취아더</b>처럼 한 단어로 붙고, 강세는 <b>TALKing</b>과 <b>Other</b>에 떨어집니다. 'each other'를 따로 기대하면 놓치기 쉬우니 <b>리취아더</b> 소리 덩어리로 익혀 두세요.",
+        "examples": [
+          {
+            "en": "Sorry, go ahead — I think we were both trying to jump in at the same time.",
+            "ko": "죄송해요, 먼저 말씀하세요 — 둘이 동시에 끼어들려고 했던 것 같네요."
+          },
+          {
+            "en": "Sorry, go ahead — I think we were thinking the same thing about the batch release date.",
+            "ko": "죄송해요, 말씀하세요 — 배치 출하일에 대해 같은 생각을 하고 있었던 것 같아요."
+          },
+          {
+            "en": "No, please go ahead — I'll come back to the budget question after you finish.",
+            "ko": "아니에요, 먼저 말씀하세요 — 말씀 끝나시면 예산 질문으로 다시 돌아올게요."
+          }
+        ],
+        "vocab": [
+          {
+            "term": "go ahead",
+            "ko": "'먼저 하세요/계속하세요'. 말이 겹쳤을 때 발언권을 양보하는 가장 자연스러운 표현."
+          },
+          {
+            "term": "talk over each other",
+            "ko": "서로 말이 겹치다. 화상회의 지연 때문에 자주 생기는 상황을 탓하지 않고 묘사하는 표현."
+          },
+          {
+            "term": "jump in",
+            "ko": "(대화에) 끼어들다·발언하다. 'Can I jump in here?'처럼 발언권을 요청할 때도 씀."
+          }
+        ],
+        "tip": "말이 겹쳤을 때 양보하는 매너 표현 — 직급과 상관없이 쓸 수 있고, 상대가 'No, you go ahead'라고 돌려주면 짧게 'Thanks'하고 말하면 됨."
+      }
+    },
+    {
+      "id": "s154",
+      "en": "Do you have a rough sense of when the results will be ready?",
+      "ko": "결과가 언제쯤 나올지 대략 감이 있으신가요?",
+      "pattern": "Do you have a rough sense of ~?",
+      "notes": "Do you have a는 <b>쥬해버</b>처럼 Do you가 <b>쥬</b>로 줄고 have a가 <b>해버</b>로 붙어요. rough sense of는 <b>러프센서브</b>로 of가 <b>어브</b>로 약해지고, when the는 <b>웬더</b>, results will be는 <b>리절츠윌비</b>로 will이 거의 <b>을</b> 정도로만 남습니다.",
+      "scenario": "cro-results-review",
+      "tags": [
+        "timeline",
+        "asking"
+      ],
+      "added": "2026-11-30",
+      "srs": {
+        "box": 1,
+        "next_review": "2026-11-30",
+        "last_result": null
+      },
+      "listening": {
+        "attempts": 0,
+        "correct": 0,
+        "missed_words": [],
+        "weak_accents": []
+      },
+      "study": {
+        "sound": "<b>Do you have | a rough sense | of when | the results | will be ready?</b>로 나눠 들으면 됩니다. 문장 첫머리 <b>Do you have a</b>는 <b>두유해버</b>, 빠르면 <b>쥬해버</b>까지 줄어 질문인지도 모르게 지나갑니다. <b>rough sense of</b>는 gh가 f 소리로 <b>러프센스어브</b>, 이어서 <b>sense of</b>가 <b>센서브</b>로 붙고 of의 v는 거의 사라집니다. 강세는 <b>ROUGH</b>와 <b>WHEN</b>, <b>READ</b>y에 실리므로 이 세 단어가 질문의 뼈대입니다. <b>of when the</b>는 <b>어웬더</b>로 흐릿하게, <b>results</b>는 강세가 둘째 음절이라 <b>리절츠</b>(ZULTS)로 들리고 re-는 약해집니다. 마지막 <b>will be ready</b>는 will이 <b>을</b> 수준으로 줄어 <b>을비레디</b>, ready의 d는 flap 되어 <b>레리</b>에 가깝게 들리기도 합니다.",
+        "examples": [
+          {
+            "en": "Do you have a rough sense of how long the stability study will take?",
+            "ko": "안정성 시험이 대략 얼마나 걸릴지 감이 있으신가요?"
+          },
+          {
+            "en": "Do you have a rough sense of the total cost if we add a second cohort?",
+            "ko": "코호트를 하나 더 추가하면 총 비용이 대략 얼마일지 짐작되시나요?"
+          },
+          {
+            "en": "Do you have a rough sense of when we could get the draft report for internal review?",
+            "ko": "사내 검토용 보고서 초안을 대략 언제쯤 받을 수 있을지 아시나요?"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "a rough sense of ~",
+            "ko": "~에 대한 대략적인 감·짐작. 확정 답을 요구하지 않아 상대가 부담 없이 답하게 하는 완곡 표현."
+          },
+          {
+            "term": "ballpark (figure)",
+            "ko": "대략적인 수치. 'Can you give me a ballpark?'처럼 rough sense와 비슷하게 일정·비용 추정을 물을 때 씀."
+          },
+          {
+            "term": "be ready",
+            "ko": "(결과·자료가) 준비되다/나오다. 'When will the data be ready?'처럼 CRO 결과 일정 질문에 기본으로 쓰임."
+          }
+        ],
+        "tip": "CRO·파트너에게 일정을 물을 때 압박 없이 묻는 정중한 표현 — 'When will it be done?'보다 훨씬 부드럽고, 답이 추정치임을 서로 인정하는 뉘앙스."
+      }
+    },
+    {
+      "id": "s155",
+      "en": "It might make sense to run a pilot before we scale up.",
+      "ko": "규모를 키우기 전에 파일럿을 먼저 돌려보는 게 좋을 수도 있겠어요.",
+      "pattern": "It might make sense to ~ before we ~",
+      "notes": "It might은 <b>잇마잇</b>에서 두 t가 모두 끊기듯 삼켜져 <b>이마잇</b>처럼 들려요. make sense to는 <b>메익센스터</b>로 to가 <b>터</b>로 약해지고, run a pilot은 <b>러너파일럿</b>처럼 run a가 붙습니다. scale up은 <b>스케이럽</b>으로 l과 u가 이어져요.",
+      "scenario": "cro-protocol",
+      "tags": [
+        "suggestion",
+        "planning"
+      ],
+      "added": "2026-11-30",
+      "srs": {
+        "box": 1,
+        "next_review": "2026-11-30",
+        "last_result": null
+      },
+      "listening": {
+        "attempts": 0,
+        "correct": 0,
+        "missed_words": [],
+        "weak_accents": []
+      },
+      "study": {
+        "sound": "<b>It might make sense | to run a pilot | before we | scale up.</b>으로 끊어 들으세요. <b>It might</b>는 It의 t가 막히고 might의 t도 다음 m 앞에서 터지지 않아 <b>잇마잇</b>이 아니라 <b>이마이</b>처럼 들립니다. <b>make sense</b>는 k가 s 앞에서 약해져 <b>메익센스</b>, 강세는 <b>SENSE</b>에 옵니다. <b>to run a pilot</b>은 to가 <b>러/터</b>로 약해지고 run a가 이어져 <b>러너</b>, 그래서 <b>터러너파일럿</b>처럼 들리며 pilot의 끝 t는 거의 삼켜집니다. <b>before we</b>는 <b>비포위</b>로 흐리게, 마지막 <b>scale up</b>은 l과 u가 연음되어 <b>스케일럽</b>, 강세는 <b>UP</b>쪽으로 이동해 끝이 또렷합니다. 핵심어 <b>PIlot</b>과 <b>scale UP</b>만 잡으면 제안 내용이 들립니다.",
+        "examples": [
+          {
+            "en": "It might make sense to do a feasibility check before we commit to the full study.",
+            "ko": "본 시험에 확정하기 전에 타당성 검토를 먼저 해 보는 게 좋을 것 같아요."
+          },
+          {
+            "en": "It might make sense to align with the regulatory team before we finalize the protocol.",
+            "ko": "프로토콜을 확정하기 전에 허가팀과 먼저 맞춰 보는 게 좋을 것 같습니다."
+          },
+          {
+            "en": "It might make sense to get a second quote before we sign with this CRO.",
+            "ko": "이 CRO와 계약하기 전에 견적을 하나 더 받아 보는 게 좋을 것 같아요."
+          }
+        ],
+        "vocab": [
+          {
+            "term": "It might make sense to ~",
+            "ko": "~하는 게 합리적일 것 같다. 'We should ~'보다 훨씬 부드러운 제안 표현으로 상대 의견을 존중하는 느낌."
+          },
+          {
+            "term": "run a pilot",
+            "ko": "파일럿(예비) 시험을 진행하다. run은 실험·분석·시험을 '돌리다'는 뜻의 핵심 콜로케이션(run an assay, run the numbers)."
+          },
+          {
+            "term": "scale up",
+            "ko": "규모를 확대하다. 바이오에서는 공정 스케일업(실험실→생산 규모)이나 시험 규모 확대 모두에 씀."
+          }
+        ],
+        "tip": "파트너나 상사에게 반대 없이 대안을 제안할 때 좋은 완곡 표현 — 결정권이 상대에게 있는 자리(CRO 협상·임원 회의)에서 특히 유용함."
+      }
+    },
+    {
+      "id": "s156",
+      "en": "What are the next steps on your end, and how can we help?",
+      "ko": "그쪽에서는 다음 단계가 어떻게 되나요, 저희가 도울 일이 있을까요?",
+      "pattern": "What are the next steps on your end, and ~?",
+      "notes": "What are the는 <b>워러더</b>처럼 t가 flap되어 <b>ㄹ</b>로 바뀌고 are는 거의 안 들려요. next steps는 <b>넥스텝스</b>로 next의 t가 사라지고, on your end는 <b>온유어렌드</b>처럼 your end가 붙습니다. how can we는 <b>하우큰위</b>로 can이 <b>큰</b>으로 약해져요.",
+      "scenario": "cro-kickoff",
+      "tags": [
+        "next-steps",
+        "collaboration"
+      ],
+      "added": "2026-11-30",
+      "srs": {
+        "box": 1,
+        "next_review": "2026-11-30",
+        "last_result": null
+      },
+      "listening": {
+        "attempts": 0,
+        "correct": 0,
+        "missed_words": [],
+        "weak_accents": []
+      },
+      "study": {
+        "sound": "<b>What are the next steps | on your end, | and how can we help?</b>로 나눠 들으세요. 맨 앞 <b>What are the</b>는 t가 flap 되어 <b>와러더</b>, 거의 한 음절처럼 빠르게 지나갑니다. <b>next steps</b>는 x의 ks와 st가 겹쳐 t가 탈락하고 <b>넥스텝스</b>로 들리며 강세는 <b>NEXT</b>에 옵니다. <b>on your end</b>는 n과 y, r과 e가 연달아 이어져 <b>오녀렌</b>처럼 한 덩어리가 되고 끝 d는 거의 안 들립니다 — 이 부분이 가장 놓치기 쉬운 곳입니다. 뒤의 <b>and how can we help</b>는 and가 <b>은</b>, can이 약형 <b>큰</b>으로 줄어 <b>은하우큰위헬프</b>가 되며, 강세는 <b>HELP</b>에 떨어집니다. help의 끝 p는 입만 닫고 터뜨리지 않는 경우가 많아 <b>헬</b>로 끝나는 듯 들립니다.",
+        "examples": [
+          {
+            "en": "What are the next steps on your side, and is there anything you need from us?",
+            "ko": "그쪽 다음 단계는 어떻게 되나요? 저희 쪽에서 필요한 게 있을까요?"
+          },
+          {
+            "en": "What are the next steps on your end, and when should we expect the site selection list?",
+            "ko": "그쪽 다음 단계는 무엇이고, 사이트 선정 목록은 언제쯤 받을 수 있을까요?"
+          },
+          {
+            "en": "Just to wrap up — what are the next steps on your end, and how can we help speed things up?",
+            "ko": "정리하자면, 그쪽 다음 단계는 무엇이고 일정 단축을 위해 저희가 뭘 도와드리면 될까요?"
+          }
+        ],
+        "vocab": [
+          {
+            "term": "next steps",
+            "ko": "후속 조치·다음 단계. 회의 마무리 때 'Let's go over the next steps'처럼 액션 아이템 정리에 필수."
+          },
+          {
+            "term": "on your end",
+            "ko": "그쪽 입장/담당 쪽에서. 'on your side'와 같은 뜻이며 'on our end'로 우리 쪽 상황을 말할 때도 씀."
+          },
+          {
+            "term": "wrap up",
+            "ko": "(회의를) 마무리하다. 'Let's wrap up'으로 회의 끝내기 신호를 줄 때 자연스러움."
+          }
+        ],
+        "tip": "킥오프·정기 미팅 마무리에 쓰는 협력적 표현 — 상대 책임을 확인하면서 'how can we help'로 지원 의사를 보여 CRO·파트너와의 관계를 부드럽게 유지함."
+      }
     }
   ]
 }
